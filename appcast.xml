@@ -3,6 +3,23 @@
     <channel>
         <title>Planfristen</title>
         <item>
+            <title>0.1.17</title>
+            <pubDate>Mon, 21 Dec 2026 13:08:59 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Behoben: Alte Erinnerungen früherer Versionen werden jetzt von selbst aufgeräumt. Nach dem Update startet Planfristen einmal kurz jede frühere Version unsichtbar, damit sie ihre alten Meldungen abmeldet. Bitte Planfristen nach dem Update etwa 5 Minuten offen lassen. Dabei können kurz Fenster erscheinen und verschwinden.</p>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen-0.1.17.zip" length="3214392" type="application/octet-stream" sparkle:edSignature="0FR2w66JYpvHspKXeCV5WqJh3unDMlqX9eN2HDec4WwCBVb374pUF9kcIZTzz02OUEbhUU6obITQEcBAU99uAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen18-17.delta" sparkle:deltaFrom="17" length="294782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v36s7doayN/NEgVBLt8MwTo3wRemn8yN1poeplFR4/UrYGTJaqf2kEyEsVoD87NotTRhyL9ZY5O2rGbkBlMCBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen18-16.delta" sparkle:deltaFrom="16" length="921898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v7SWtpxqSrcI4IjpudabdcGen1MOeIieTnvFIX7RNFiIMSaxlswUm9dQpzgEyBPcad/tjXM+0PeSYTCDhkNSAg=="/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen18-15.delta" sparkle:deltaFrom="15" length="960990" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iEXLwRCS7LS3eWZp+xo7AodS46OzYWMuVxIYe6R+FA/r6IiSjLtv638jtf6IGwk5xOLpdhxogZRMfB7DzZb1AA=="/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen18-14.delta" sparkle:deltaFrom="14" length="976566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l5xHH+z/UL1eANR2g9nWCWAPl7GeDkDHmoIIkzqBRZIwr2lSPB+9uSS+4vpDUqD5uIfB+Aiq3cTjYBf0jpvYBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen18-13.delta" sparkle:deltaFrom="13" length="1060678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xsBEuR17jDazcoW7Kw+3v8eAY/HG8NFljrWyWkSaheyDwnOXPnGHsqROLPaYihRcc++KGlqe1Cyd4A1bWsRWAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.16</title>
             <pubDate>Mon, 21 Dec 2026 12:35:17 +0100</pubDate>
             <sparkle:version>17</sparkle:version>
@@ -12,11 +29,11 @@
 ]]></description>
             <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen-0.1.16.zip" length="3165059" type="application/octet-stream" sparkle:edSignature="WsrXNkdgws1I9Ufhi95zscYEx/THYirieGkQOvwExIxO9/qGLuwbTxXLAt6BLpyGss5W5IIl4eJuvX+iC3yXAA=="/>
             <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-16.delta" sparkle:deltaFrom="16" length="874770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zXx/GgEeH90TJ9GmfT8Vjr1mKMfHAtO5q8uIWzJKGrXXGnwH6EZqXLPbdBfcb9DkbJrTxjoctbuqbOdSIHl1CQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-15.delta" sparkle:deltaFrom="15" length="914526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3EGHI6vzdSQCTptwCrwzfAOLqTp7hX9hkAB+pZIvjxsw64rYRpUh3Y6f3vObNDKQ8RbV8yIMpz0OTfHfC79OBw=="/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-14.delta" sparkle:deltaFrom="14" length="932418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fTiBU4U0DnU8Omkm1f4ABVFdNYC6/iut2+DyGKwM0FUW5tum4GjY97jb1SWv34oRdrLrvZ1DAxa/7D7ZcXTwBg=="/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-13.delta" sparkle:deltaFrom="13" length="1023542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5qJZjfUNFsUJ/1VTGqRfwzladiOCauakrSnSmJHYwaPETBjo2plY7l8ndQFJ3/ABqCf5nJofBodsO82PfosyAg=="/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-12.delta" sparkle:deltaFrom="12" length="1063766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zWVpAQfm00mmsORJCSeZUbcR2n+loNXtwWuFqgDQs5cvePNCOgvXWm7NaFm4fblDeZqYDcNsDG5wjLy+MmcPBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-16.delta" sparkle:deltaFrom="16" length="874770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-15.delta" sparkle:deltaFrom="15" length="914526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-14.delta" sparkle:deltaFrom="14" length="932418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-13.delta" sparkle:deltaFrom="13" length="1023542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
+                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen17-12.delta" sparkle:deltaFrom="12" length="1063766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
             </sparkle:deltas>
         </item>
         <item>
@@ -34,23 +51,6 @@
                 <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen16-13.delta" sparkle:deltaFrom="13" length="601726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
                 <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen16-12.delta" sparkle:deltaFrom="12" length="716102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
                 <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen16-11.delta" sparkle:deltaFrom="11" length="1045598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.14</title>
-            <pubDate>Mon, 30 Nov 2026 08:25:54 +0100</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>Neu: Pro Lieferung wählbar, wer im Büro die Unterlagen erhalten hat (TA, SC oder SC / TA), auch aus der Excel-Spalte «Empfänger LAIN». Kalendertermine sind neu standardmässig ausgeschaltet.</p>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen-0.1.14.zip" length="3091137" type="application/octet-stream" sparkle:edSignature="N1bgbrkqauDEAbKKMdgV0Vbz5O6LLfSgKn7J/NrQ3Zs/WGPlpqpSPPa3UTgfdaA8kD9sA/uUMh6/ORuVWgcMAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen15-14.delta" sparkle:deltaFrom="14" length="246286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen15-13.delta" sparkle:deltaFrom="13" length="519522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen15-12.delta" sparkle:deltaFrom="12" length="649994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen15-11.delta" sparkle:deltaFrom="11" length="995958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
-                <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Planfristen-Releases/main/Planfristen15-10.delta" sparkle:deltaFrom="10" length="997586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"/>
             </sparkle:deltas>
         </item>
     </channel>
